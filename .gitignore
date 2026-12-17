@@ -1,0 +1,8 @@
+/build/
+/out/
+/.venv/
+/.vs/
+CMakeUserPresets.json
+*.suo
+*.user
+
